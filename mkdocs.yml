@@ -1,9 +1,9 @@
-site_name: "Maths, CS & AI Compendium"
-site_url: "https://henryndubuaku.github.io/maths-cs-ai-compendium/"
-site_description: "An open, intuition-first textbook covering mathematics, computer science, and artificial intelligence from the ground up."
-site_author: "Henry Ndubuaku"
-repo_url: "https://github.com/HenryNdubuaku/maths-cs-ai-compendium"
-repo_name: "HenryNdubuaku/maths-cs-ai-compendium"
+site_name: "Maths, CS & AI Compendium (CN)"
+site_url: "https://lionad-morotar.github.io/maths-cs-ai-compendium-cn/"
+site_description: "An open, intuition-first textbook covering mathematics, computer science, and artificial intelligence from the ground up. (Chinese Translation)"
+site_author: "Henry Ndubuaku / Lionad-Morotar"
+repo_url: "https://github.com/Lionad-Morotar/maths-cs-ai-compendium-cn"
+repo_name: "Lionad-Morotar/maths-cs-ai-compendium-cn"
 
 docs_dir: .
 
@@ -64,7 +64,7 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/HenryNdubuaku/maths-cs-ai-compendium
+      link: https://github.com/Lionad-Morotar/maths-cs-ai-compendium-cn
 
 nav:
   - Home: index.md
